@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "senmar-ai-skills",
+  "description": "Reusable Claude Code skills for building and running services",
+  "owner": {
+    "name": "senmar123"
+  },
+  "plugins": [
+    {
+      "name": "sre-toolkit",
+      "source": "./plugins/sre-toolkit",
+      "description": "Skills for turning requirements into plans and building, reviewing and operating services",
+      "category": "development"
+    }
+  ]
+}
