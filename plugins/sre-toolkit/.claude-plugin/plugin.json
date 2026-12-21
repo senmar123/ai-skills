@@ -1,0 +1,11 @@
+{
+  "name": "sre-toolkit",
+  "displayName": "SRE Toolkit",
+  "description": "Skills for turning requirements into plans and building, reviewing and operating services",
+  "author": {
+    "name": "senmar123"
+  },
+  "repository": "https://github.com/senmar123/ai-skills",
+  "license": "MIT",
+  "keywords": ["requirements", "planning", "spring-boot", "sre"]
+}
