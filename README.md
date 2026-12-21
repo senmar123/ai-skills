@@ -43,7 +43,9 @@ claude plugin marketplace add senmar123/ai-skills
 claude plugin install sre-toolkit@senmar-ai-skills
 ```
 
-This repository is private, so your machine needs git access to it. Run `gh auth login` and then `gh auth setup-git` once. If you have no GitHub SSH key, set `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`.
+This repository is public, so no credentials are needed. If you have no GitHub SSH key, set `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1` so installs from inside a session clone over HTTPS. If the repository is ever made private, also run `gh auth login` and then `gh auth setup-git` once on each machine.
+
+Keep secrets, internal hostnames and real customer data out of skills, because anyone can read this repository.
 
 ### Share with everyone working in a repository
 
